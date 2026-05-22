@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ombré Rosée Atelier Aesthetics | Luxury Mobile Beauty & Aesthetics</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Ombré Rosée Atelier Aesthetics delivers bespoke, luxury mobile beauty treatments directly to your door. Experience elite facials, massages, nails, lashes, and waxing.">
+  <meta name="keywords" content="luxury aesthetics, mobile beauty salon, home spa, facial treatments, relaxation massage, gel nails, lash extensions, mobile waxing, beauty aesthetics">
+  <meta name="author" content="Ombré Rosée Atelier Aesthetics">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ombrerosee.atelier/">
+  <meta property="og:title" content="Ombré Rosée Atelier Aesthetics | Luxury Mobile Beauty">
+  <meta property="og:description" content="Premium mobile beauty treatments and aesthetics delivered to your space. Booking available via WhatsApp.">
+  <meta property="og:image" content="https://ombrerosee.atelier/assets/og-image.jpg">
+
+  <!-- Favicon placeholder (Standard high-res apple touch icon/fav) -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌹</text></svg>">
+
+  <!-- Google Fonts Preconnect and Links for Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header & Navigation Drawer
+       ========================================================================== -->
+  <header class="main-header" id="main-header">
+    <nav class="nav-container">
+      <a href="#" class="logo" id="nav-logo" aria-label="Ombré Rosée Atelier Aesthetics Home">
+        <span class="logo-main">OMBRÉ ROSÉE</span>
+        <span class="logo-sub">Atelier Aesthetics</span>
+      </a>
+      
+      <div class="nav-links" id="nav-links-menu">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#why-choose-us" class="nav-link">Why Us</a>
+        <a href="#policies" class="nav-link">Policies</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://wa.me/263713541597" target="_blank" rel="noopener noreferrer" class="btn-primary nav-cta" id="header-cta-btn">Book Now</a>
+      </div>
+      
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         1. Hero Section
+         ========================================================================== -->
+    <section class="hero" id="home">
+      <!-- Animated floating rose petals container -->
+      <div class="petal-container" id="rose-petals-box"></div>
+      
+      <div class="hero-content fade-in-stagger">
+        <div class="hero-logo-box">
+          <h1 class="hero-logo-main">OMBRÉ ROSÉE</h1>
+          <div class="hero-logo-sub">Atelier Aesthetics</div>
+        </div>
+        <p class="hero-tagline">Beauty. Confidence. Elevated.</p>
+        <p class="hero-subtagline">Luxury Aesthetics. Delivered To You.</p>
+        <div>
+          <a href="https://wa.me/263713541597" target="_blank" rel="noopener noreferrer" class="btn-primary" id="hero-cta-btn">Book Your Appointment</a>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator" id="scroll-indicator-btn" onclick="document.getElementById('services').scrollIntoView({ behavior: 'smooth' });">
+        <span>Discover</span>
+        <div class="mouse-icon"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         2. Services Section (Tabbed Navigation)
+         ========================================================================== -->
+    <section class="services-section container reveal" id="services">
+      <h2>Our Premium Rituals</h2>
+      
+      <!-- Elegant Stylized Rose SVG Section Divider -->
+      <div class="divider">
+        <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+          <!-- Stylized single rose and vine ornament -->
+          <path d="M50 4C47.8 4 46.5 5.5 47 7.5C47.5 9.5 50 10.5 52.5 9C55 7.5 54 4 50 4ZM50 4C51.5 4.8 52.3 6.3 52 7C51.7 7.7 50.5 7.8 50 7C49.5 6.2 49 5 50 4ZM43.5 10C41 10 39.5 12 40 14C40.5 16 43 17 45.5 15.5C48 14 47 11 43.5 10ZM56.5 10C53 11 52 14 54.5 15.5C57 17 59.5 16 60 14C60.5 12 59 10 56.5 10Z" />
+          <path d="M50 12C50 17 48 20 40 20M50 15C50 18 52 19 60 19" stroke="currentColor" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- Tab Buttons Grid -->
+      <nav class="tabs-nav" aria-label="Services categories selection">
+        <button class="tab-btn active" data-tab="facials" id="tab-facials">Facial Treatments</button>
+        <button class="tab-btn" data-tab="body" id="tab-body">Body & Massage</button>
+        <button class="tab-btn" data-tab="nails" id="tab-nails">Nail Services</button>
+        <button class="tab-btn" data-tab="lashes" id="tab-lashes">Lashes & Brows</button>
+        <button class="tab-btn" data-tab="waxing" id="tab-waxing">Waxing</button>
+      </nav>
+
+      <!-- TAB 1: FACIALS PANEL -->
+      <div class="tab-panel active" id="facials-panel" role="tabpanel" aria-labelledby="tab-facials">
+        <div class="services-grid">
+          <!-- Column 1 -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12,2C6.48,2,2,6.48,2,12s4.48,10,10,10,10-4.48,10-10S17.52,2,12,2Zm1,17.93c-3.95-.49-7-3.85-7-7.93,0-.62,.08-1.21,.21-1.79L10,14v1c0,1.1,.9,2,2,2v2.93Zm5.9-3.53c-.18-.54-.65-.95-1.22-.95h-.68v-3c0-.55-.45-1-1-1h-6v-2h2c.55,0,1-.45,1-1V5h1c1.1,0,2-.9,2-2,.41,.09,.81,.22,1.21,.38L15,5v1c0,1.1,.9,2,2,2h.74c.48,.86,.85,1.8,1.06,2.8l-1.92,.96c-.39,.19-.59,.64-.47,1.06l.72,2.58Z"/></svg>
+              Essential Radiance
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Classic Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$35</span>
+                </div>
+                <p class="menu-item-desc">Deep cleanse, exfoliation, gentle extractions, bespoke clay mask & intensive hydration boost.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Hydrating Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$40</span>
+                </div>
+                <p class="menu-item-desc">Intense molecular hydration therapy specifically crafted for dry, parched, or dehydrated skin types.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brightening Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Vitamin-C infusion and active botanicals targeting surface dullness and uneven skin pigmentation.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="1.5"/><path d="M12 6V18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M18 12L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Advanced Corrections
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Deluxe Glow Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Relaxing facial steam, scrub exfoliation, thorough extractions, treatment mask, signature facial massage & serum infusion.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Anti-Ageing Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$50</span>
+                </div>
+                <p class="menu-item-desc">Premium firming botanical complexes and contouring massage to smooth, plump, and reduce fine lines.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Acne Clarifying Facial</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Deep purifying, decongesting treatment to control breakouts, reduce inflammation, and balance oils.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Chemical Peel</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$60</span>
+                </div>
+                <p class="menu-item-desc">Advanced cellular exfoliation and acid peel to resurface, renew, and visibly improve overall skin texture.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="services-footer-note">All facials include skin analysis & personalised aftercare advice.</p>
+      </div>
+
+      <!-- TAB 2: BODY & MASSAGE PANEL -->
+      <div class="tab-panel" id="body-panel" role="tabpanel" aria-labelledby="tab-body">
+        <div class="services-grid">
+          <!-- Column 1: Body Treatments -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              Body Treatments
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Body Scrub</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$40</span>
+                </div>
+                <p class="menu-item-desc">Exfoliating full-body polish to eliminate dead cells and unveil smooth, baby-soft skin.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Body Polish</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Luxurious ultra-fine scrub and moisture wrap, leaving your entire body glowing and luminous.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Body Wrap</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$50</span>
+                </div>
+                <p class="menu-item-desc">Detoxifying and highly nourishing body mask wrap to slim, contour, and thoroughly hydrate.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Massages -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" fill="currentColor"/></svg>
+              Massage Therapy
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Relaxation Massage</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$40</span>
+                </div>
+                <p class="menu-item-desc">Swedish-inspired light-to-medium pressure massage to calm the nervous system and relieve stress.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Deep Tissue Massage</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Focused therapeutic pressure aiming at deeper muscle layers to resolve chronic tension and knots.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Hot Stone Massage</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$50</span>
+                </div>
+                <p class="menu-item-desc">Warm volcanic basalt stones glide over tired muscles, delivering deep heat therapy and profound ease.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: NAILS PANEL -->
+      <div class="tab-panel" id="nails-panel" role="tabpanel" aria-labelledby="tab-nails">
+        <div class="sub-grid-3col">
+          <!-- Hands Column -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16z" fill="currentColor"/></svg>
+              Hands Design
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Classic Manicure</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$15</span>
+                </div>
+                <p class="menu-item-desc">Nail shaping, cuticle grooming, hand massage, and normal lacquer polish.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Gel Manicure</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$25</span>
+                </div>
+                <p class="menu-item-desc">Long-lasting LED-cured premium gel overlay over expertly prepped natural nails.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Acrylic Full Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$30</span>
+                </div>
+                <p class="menu-item-desc">Sculpted premium acrylic extensions tailored with flawless apex and customized shape.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Acrylic Infill</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+                <p class="menu-item-desc">Rebalance and fill growth area of existing acrylic nails (recommended 2-3 weeks).</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Nail Art (per nail)</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$2+</span>
+                </div>
+                <p class="menu-item-desc">Hand-painted designs, foils, gems or encapsulation on specific fingers.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feet Column -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" fill="currentColor"/></svg>
+              Feet Rituals
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Classic Pedicure</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+                <p class="menu-item-desc">Relaxing foot soak, heel rasping, skin scrub, nail care, massage and polish.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Gel Pedicure</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$30</span>
+                </div>
+                <p class="menu-item-desc">Premium pedicure sequence complete with smudge-proof, instantly dry gel polish overlay.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Toe Nail Art (per toe)</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$2+</span>
+                </div>
+                <p class="menu-item-desc">Delicate details or crystal accents on toe overlays.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add-ons Column -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              Enhancements
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">French Tip Finish</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$5</span>
+                </div>
+                <p class="menu-item-desc">Timeless, elegant white or colored French line accents.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Chrome Pigment</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$5</span>
+                </div>
+                <p class="menu-item-desc">Highly reflective metallic, glazed donut, or holographic powder finish.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Complex Art Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$5+</span>
+                </div>
+                <p class="menu-item-desc">Advanced multi-layered nail art, 3D gel carvings, or abstract custom aesthetics.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: LASHES & BROWS PANEL -->
+      <div class="tab-panel" id="lashes-panel" role="tabpanel" aria-labelledby="tab-lashes">
+        <div class="services-grid">
+          <!-- Lash Extensions -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" fill="currentColor"/></svg>
+              Eyelash Extensions
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Classic Lash Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$30</span>
+                </div>
+                <p class="menu-item-desc">Elegant 1:1 single-lash extensions applied for a natural, defined, mascara-like look.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Hybrid Lash Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$35</span>
+                </div>
+                <p class="menu-item-desc">A textured blending of classic and volume fans, adding soft density and dimension.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Volume Lash Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$40</span>
+                </div>
+                <p class="menu-item-desc">Handcrafted 3D-5D lash fans applied to every single natural lash for dynamic fullness.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Mega Volume Set</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$45</span>
+                </div>
+                <p class="menu-item-desc">Our densest set using ultra-fine extensions in 6D-10D fans for an ultimate, high-drama blacked-out effect.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Lash Infill (2-3 wks)</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+                <p class="menu-item-desc">Removal of outgrown extensions and replacements for fresh symmetry (must have >40% lashes remaining).</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Lash Infill (3-4 wks)</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$25</span>
+                </div>
+                <p class="menu-item-desc">Extended maintenance fill to restore full set lushness.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Brows -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              Eyebrow Styling
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brow Shaping</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$10</span>
+                </div>
+                <p class="menu-item-desc">Precise mapping and shaping using high-quality wax, tweezers, and trimming.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brow Tint</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$10</span>
+                </div>
+                <p class="menu-item-desc">Custom pigmented tinting to define sparse hairs and enrich natural brow color.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brow Lamination</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$30</span>
+                </div>
+                <p class="menu-item-desc">Keratin-infused treatment relaxing brow hairs to set them in a fuller, brushed-up, uniform shape.</p>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Lamination + Tint Combo</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$35</span>
+                </div>
+                <p class="menu-item-desc">The ultimate brow glow-up: full lamination, mapping, custom tint, and shape structure.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 5: WAXING PANEL -->
+      <div class="tab-panel" id="waxing-panel" role="tabpanel" aria-labelledby="tab-waxing">
+        <div class="services-grid">
+          <!-- Face Waxing -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z" fill="currentColor"/></svg>
+              Facial Waxing
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brows</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$8</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Upper Lip</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$7</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Chin</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$7</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Sides of Face</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$10</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Full Face Wax</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$25</span>
+                </div>
+                <p class="menu-item-desc">Includes forehead, cheeks, nose, upper lip, chin and sideburn areas.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Body Waxing -->
+          <div class="menu-category-card glass-panel">
+            <h3 class="menu-category-title">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+              Body Waxing
+            </h3>
+            <div class="menu-items-list">
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Underarms</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$12</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Half Arms</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$15</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Full Arms</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Bikini Line</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$15</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Brazilian</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$25</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Half Legs</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Full Legs</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$30</span>
+                </div>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-header">
+                  <span class="menu-item-title">Back / Chest (each)</span>
+                  <div class="menu-item-leader"></div>
+                  <span class="menu-item-price">$20</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative Rose Separator -->
+    <div class="divider reveal">
+      <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 4C47.8 4 46.5 5.5 47 7.5C47.5 9.5 50 10.5 52.5 9C55 7.5 54 4 50 4ZM50 4C51.5 4.8 52.3 6.3 52 7C51.7 7.7 50.5 7.8 50 7C49.5 6.2 49 5 50 4ZM43.5 10C41 10 39.5 12 40 14C40.5 16 43 17 45.5 15.5C48 14 47 11 43.5 10ZM56.5 10C53 11 52 14 54.5 15.5C57 17 59.5 16 60 14C60.5 12 59 10 56.5 10Z" />
+        <path d="M50 12C50 17 48 20 40 20M50 15C50 18 52 19 60 19" stroke="currentColor" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- ==========================================================================
+         3. Why Choose Us Section
+         ========================================================================== -->
+    <section class="why-section container reveal" id="why-choose-us">
+      <h2>The Atelier Standard</h2>
+      
+      <div class="why-grid stagger-reveal">
+        <!-- Card 1: Expert Care -->
+        <div class="why-card glass-panel">
+          <div class="why-icon-box">
+            <!-- Hand / Sparkles / Lotus Outline -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 22C17.52 22 22 17.52 22 12S17.52 2 12 2 2 6.48 2 12s4.48 10 10 10zm-1-17.93c.33-.05.67-.07 1-.07 3.86 0 7 3.14 7 7 0 .33-.02.67-.07 1H17c-1.1 0-2-.9-2-2v-1c0-1.1-.9-2-2-2h-2V4.07zM5.07 9c.05-.33.07-.67.07-1 0-.96.2-1.87.55-2.7L9.4 9H5.07zm0 2h5.33l-4 6.93c-.86-1.17-1.37-2.61-1.37-4.17 0-.96.2-1.87.55-2.76h-.51zm12.33 6.93l-4-6.93h5.33c.35.89.55 1.8.55 2.76 0 1.56-.51 3-1.37 4.17h-.51z" /></svg>
+          </div>
+          <h3 class="why-card-title">Expert Care</h3>
+          <p class="why-card-text">Every treatment begins with a thorough skin analysis, customized with clinical-grade precision to match your beauty goals perfectly.</p>
+        </div>
+
+        <!-- Card 2: Premium Products -->
+        <div class="why-card glass-panel">
+          <div class="why-icon-box">
+            <!-- Botanical / Droplet Outline -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C11.38 2 10.8 2.37 10.5 2.92L4.09 14.56C3.39 15.82 3 17.24 3 18.68 3 20.5 4.5 22 6.32 22h11.36C19.5 22 21 20.5 21 18.68c0-1.44-.39-2.86-1.09-4.12L13.5 2.92C13.2 2.37 12.62 2 12 2zm0 18c-3.1 0-5.6-2.5-5.6-5.6 0-1 .27-1.97.77-2.83l4.83-8.72 4.83 8.72c.5.86.77 1.83.77 2.83 0 3.1-2.5 5.6-5.6 5.6z" /></svg>
+          </div>
+          <h3 class="why-card-title">Premium Products</h3>
+          <p class="why-card-text">We strictly formulate using high-performance, non-toxic active botanicals and clinically proven ingredients for flawless results.</p>
+        </div>
+
+        <!-- Card 3: Luxury Experience -->
+        <div class="why-card glass-panel">
+          <div class="why-icon-box">
+            <!-- Sparkles / Diamond / Crown Outline -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.01 21.49L2.39 11.88a1 1 0 010-1.41L12.01 1a1 1 0 011.41 0l9.62 9.62a1 1 0 010 1.41l-9.62 9.62a1 1 0 01-1.41-.16zm-7.5-10.3l7.5 7.5 7.5-7.5-7.5-7.5-7.5 7.5z" /></svg>
+          </div>
+          <h3 class="why-card-title">Luxury Experience</h3>
+          <p class="why-card-text">A private spa sanctuary brought directly to your home. Premium linens, warm aromatics, and ultimate personalized discretion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative Rose Separator -->
+    <div class="divider reveal">
+      <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 4C47.8 4 46.5 5.5 47 7.5C47.5 9.5 50 10.5 52.5 9C55 7.5 54 4 50 4ZM50 4C51.5 4.8 52.3 6.3 52 7C51.7 7.7 50.5 7.8 50 7C49.5 6.2 49 5 50 4ZM43.5 10C41 10 39.5 12 40 14C40.5 16 43 17 45.5 15.5C48 14 47 11 43.5 10ZM56.5 10C53 11 52 14 54.5 15.5C57 17 59.5 16 60 14C60.5 12 59 10 56.5 10Z" />
+        <path d="M50 12C50 17 48 20 40 20M50 15C50 18 52 19 60 19" stroke="currentColor" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- ==========================================================================
+         4. Policies Section (Accordion Component)
+         ========================================================================== -->
+    <section class="policies-section container reveal" id="policies">
+      <h2>Booking & Service Policies</h2>
+      
+      <div class="policies-wrapper">
+        <!-- 1. Appointment Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11zM7 11h5v5H7v-5z"/></svg>
+              </span>
+              <span class="accordion-title">Appointment Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Confirmed exclusively via WhatsApp, Instagram, or direct consultation. Requires client details, treatment selection, preferred time & location. Confirmed only after explicit approval.
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Deposit Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+              </span>
+              <span class="accordion-title">Deposit Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Non-refundable deposit may be required for premium services, group bookings, travel appointments, or extended sessions. Failure to complete deposit within requested timeframe results in automatic cancellation.
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Cancellation Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/></svg>
+              </span>
+              <span class="accordion-title">Cancellation Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Minimum 24 hours notice required. Same-day cancellations may result in partial booking restrictions. Repeated cancellations will require full prepayment prior to scheduling next session.
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Late Arrival Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+              </span>
+              <span class="accordion-title">Late Arrival Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              A 10–15 minute grace period is accommodated. Excessive lateness may result in a shortened treatment time, rescheduling, or complete cancellation. Full session charges will still apply.
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Mobile Service Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-5 14H4v-4h11v4zm0-5H4V9h11v4zm5 5h-4V9h4v9z"/></svg>
+              </span>
+              <span class="accordion-title">Mobile Service Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Clients must provide a clean, safe, and comfortable working space with proper ventilation, lighting, and adequate seating. Travel fees may apply depending on distance and location complexity.
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Health & Safety Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+              </span>
+              <span class="accordion-title">Health & Safety</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Clients are required to disclose any allergies, medical conditions, skin sensitivities, pregnancy, or current medications prior to treatment. We reserve the absolute right to refuse service if safety is compromised.
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Hygiene Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              </span>
+              <span class="accordion-title">Hygiene Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              All treatment tools are thoroughly sanitised, disinfected, and professionally maintained according to medical-grade hygiene standards. Single-use items are disposed of immediately after service.
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Children & Guest Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              </span>
+              <span class="accordion-title">Children & Guest Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              To preserve the tranquil atmosphere and focus of your aesthetician, unnecessary additional guests are discouraged. Accompanying children must be fully supervised at all times.
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Payment Policy -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+              </span>
+              <span class="accordion-title">Payment Policy</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              We gladly accept cash, mobile money transfers, bank transfers, or other pre-approved methods. Full payment is due immediately upon completion of services unless prior arrangements are confirmed.
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Results Disclaimer -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+              </span>
+              <span class="accordion-title">Results Disclaimer</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Individual aesthetic outcomes will naturally vary based on pre-existing skin condition, metabolic body response, strict aftercare compliance, and lifestyle factors. Specific timelines or guarantees cannot be given.
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Aftercare Responsibility -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              </span>
+              <span class="accordion-title">Aftercare Responsibility</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              The client takes full responsibility for following the provided aftercare pamphlets, product usage instructions, and recommended treatment timelines to prevent adverse effects and preserve optimal results.
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. Respect & Professionalism -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+              </span>
+              <span class="accordion-title">Respect & Professionalism</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Mutual professionalism, absolute discretion, and respectful interactions are strictly required at all times. Inappropriate or harassing behavior will result in immediate termination of the service and blacklisting.
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. Privacy & Confidentiality -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+              </span>
+              <span class="accordion-title">Privacy & Confidentiality</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              All personal client information, allergy documentation, and medical consultation histories remain fully confidential and private. They are never sold or shared without explicit written consent.
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. Photography & Content Consent -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span class="accordion-title-box">
+              <span class="accordion-icon-circle">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3.2"/><path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/></svg>
+              </span>
+              <span class="accordion-title">Photography & Content Consent</span>
+            </span>
+            <span class="accordion-chevron">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>
+            </span>
+          </button>
+          <div class="accordion-panel">
+            <div class="accordion-content">
+              Treatment photos or video recordings for digital portfolios, safety records, or social media pages are taken exclusively with prior client consent. Clients can withdraw consent at any time.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative Rose Separator -->
+    <div class="divider reveal">
+      <svg viewBox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 4C47.8 4 46.5 5.5 47 7.5C47.5 9.5 50 10.5 52.5 9C55 7.5 54 4 50 4ZM50 4C51.5 4.8 52.3 6.3 52 7C51.7 7.7 50.5 7.8 50 7C49.5 6.2 49 5 50 4ZM43.5 10C41 10 39.5 12 40 14C40.5 16 43 17 45.5 15.5C48 14 47 11 43.5 10ZM56.5 10C53 11 52 14 54.5 15.5C57 17 59.5 16 60 14C60.5 12 59 10 56.5 10Z" />
+        <path d="M50 12C50 17 48 20 40 20M50 15C50 18 52 19 60 19" stroke="currentColor" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- ==========================================================================
+         5. Contact & Book Section
+         ========================================================================== -->
+    <section class="contact-section container reveal" id="contact">
+      <h2>Elevate Your Beauty Journey</h2>
+      
+      <div class="contact-box glass-panel stagger-reveal">
+        <p class="contact-lead">Indulge in a premium salon and spa experience delivered right to your sanctuary. Book your personal aesthetic session today.</p>
+        
+        <!-- Massive WhatsApp Core CTA -->
+        <div class="whatsapp-wrapper">
+          <a href="https://wa.me/263713541597" target="_blank" rel="noopener noreferrer" class="btn-whatsapp" id="contact-whatsapp-btn">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.588 1.977 14.128.951 11.5.951c-5.438 0-9.863 4.37-9.867 9.8-.001 1.73.46 3.42 1.336 4.93L1.93 21.053l5.885-1.53c.1-.03.21-.04.3-.04z"/>
+            </svg>
+            Book via WhatsApp
+          </a>
+        </div>
+        
+        <!-- Channels Table / Rows -->
+        <div class="contact-channels">
+          <!-- WhatsApp & Call -->
+          <a href="tel:+263713541597" class="contact-row">
+            <span class="contact-row-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-2.2 2.2a15.045 15.045 0 01-6.59-6.59l2.2-2.21a.96.96 0 00.25-1A11.36 11.36 0 018.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c-.01-.56-.46-1.12-1-1.12z"/></svg>
+            </span>
+            <div class="contact-row-content">
+              <div class="contact-row-label">Call & WhatsApp</div>
+              <div class="contact-row-value">+263 713 541 597</div>
+            </div>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/ombre.rosee.atelier1/" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span class="contact-row-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </span>
+            <div class="contact-row-content">
+              <div class="contact-row-label">Instagram</div>
+              <div class="contact-row-value">@ombre.rosee.atelier1</div>
+            </div>
+          </a>
+
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/profile.php?id=61560934988775" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span class="contact-row-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </span>
+            <div class="contact-row-content">
+              <div class="contact-row-label">Facebook</div>
+              <div class="contact-row-value">Ombre Rosee Atelier Aesthetics</div>
+            </div>
+          </a>
+
+          <!-- Email -->
+          <a href="mailto:ombreroseatelier@gmail.com" class="contact-row">
+            <span class="contact-row-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </span>
+            <div class="contact-row-content">
+              <div class="contact-row-label">Email</div>
+              <div class="contact-row-value">ombreroseatelier@gmail.com</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       6. Footer Section
+       ========================================================================== -->
+  <footer class="footer-section" id="footer">
+    <div class="footer-logo-box">
+      <div class="footer-logo-main">OMBRÉ ROSÉE</div>
+      <div class="footer-logo-sub">Atelier Aesthetics</div>
+    </div>
+    
+    <p class="footer-thankyou">Thank you for choosing Ombré Rosée Atelier Aesthetics</p>
+    <p class="footer-tagline">Beauty. Confidence. Elevated.</p>
+    
+    <div class="footer-socials">
+      <a href="https://wa.me/263713541597" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="WhatsApp Profile">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.588 1.977 14.128.951 11.5.951c-5.438 0-9.863 4.37-9.867 9.8-.001 1.73.46 3.42 1.336 4.93L1.93 21.053l5.885-1.53c.1-.03.21-.04.3-.04z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/ombre.rosee.atelier1/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Instagram Profile">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61560934988775" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Facebook Page">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="mailto:ombreroseatelier@gmail.com" class="social-circle" aria-label="Email Office">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+    </div>
+    
+    <p class="footer-copyright" id="copyright-box">
+      &copy; 2026 Ombré Rosée Atelier Aesthetics. All Rights Reserved. Designed with elegance for elevated luxury mobile beauty.
+    </p>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
